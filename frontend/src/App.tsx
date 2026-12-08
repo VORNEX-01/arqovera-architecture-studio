@@ -3,7 +3,7 @@ import {BrowserRouter,Routes,Route,Link,useLocation} from 'react-router-dom';
 import {ArrowDown,ArrowLeft,ArrowRight,ArrowUpRight,Menu,X,Search,Heart,ShoppingBag,Plus,Minus,Mail,MapPin,Phone,Check,ChevronDown,ArrowUp} from 'lucide-react';
 import './style.css';
 
-const API='http://127.0.0.1:8000/api';
+const API=(import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/,'');
 const photos={
  hero:[
  'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2400&q=90',
